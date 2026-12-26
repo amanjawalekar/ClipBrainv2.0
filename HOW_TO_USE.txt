@@ -1,0 +1,25 @@
+========================================================
+  ClipBrain v2.0.0 — Quick Start Guide (Windows 10/11)
+  Created & Owned by Aman Doma Jawalekar
+  Support: amanjawalekar5@gmail.com
+========================================================
+
+1. UNZIP ClipBrain-v2.0.0-Windows.zip
+2. Open the extracted folder and double-click ClipBrain.exe
+   (If Windows shows SmartScreen: click "More info" -> "Run anyway")
+3. Click "Create Free Account & Start ->" (Free: 3 clips/day, 720p)
+4. Paste a YouTube/video link OR drop a local video file
+5. Leave Framing = Auto, Subtitle = Auto, Language = Hinglish or Auto
+6. Click "Generate Viral Clips" -> Preview -> Download MP4!
+
+WATCH DEMO VIDEO: Open ClipBrain-How-To-Use.mp4 in this folder.
+FULL GUIDE WITH SCREENSHOTS: Open README.md in this folder.
+
+UPGRADE VIA PAYTM UPI (Remove Watermark + 1080p60):
+  Creator: Rs.399/mo  |  Pro / Agency: Rs.999/mo
+  UPI ID:  paytmqr5n92la@ptys (Aman Doma Jawalekar)
+  Inside ClipBrain: click FREE -> Pay via Paytm -> Submit Email + UTR.
+  Paste your 30-day license key (CB1...) into "Activate License Key".
+
+Note: Windows 10/11 (64-bit) PC app. Works on NVIDIA, Intel, AMD, or CPU.
+(iOS & Android Cloud Version Coming Soon — email amanjawalekar5@gmail.com)
