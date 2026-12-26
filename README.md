@@ -66,7 +66,7 @@ Open **[ClipBrain-How-To-Use.mp4](ClipBrain-How-To-Use.mp4)** in this folder to 
 1. Inside ClipBrain, click the **`FREE`** badge at the top right.
 2. Click **`Pay ₹399 via Paytm →`** (Creator) or **`Pay ₹999 via Paytm →`** (Pro).
 3. Scan the QR code (UPI ID: **`paytmqr5n92la@ptys`** — **Aman Doma Jawalekar**) and pay.
-4. Type your **Email** + **12-digit UTR number** → click **Submit Payment Proof**.
+4. Type your **Email** + **12-digit UTR number** → click **Submit Payment Proof and Notify me on the Email**.
 5. Once verified, you receive a 30-day key (`CB1...`) — paste it into **Activate License Key** and click **Activate**!
 
 ---
